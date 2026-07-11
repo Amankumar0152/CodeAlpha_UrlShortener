@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>URL Shortener</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>URL Shortener</h2>
+
+    <form id="shortenForm">
+      <input type="text" id="longUrlInput" placeholder="Paste your long URL here" required />
+      <button type="submit">Shorten URL</button>
+    </form>
+
+    <div id="resultBox" class="url-box hidden">
+      <a href="#" id="shortUrlLink" target="_blank"></a>
+      <button class="copy-btn" id="copyBtn">Copy</button>
+    </div>
+
+    <p id="errorMsg" class="error hidden"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
